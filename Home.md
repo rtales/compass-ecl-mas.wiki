@@ -20,5 +20,5 @@ A successful run creates a new folder `outputs/<run_id>/` containing:
 - `mas_selected.csv` — the MAS-selected candidate
 - `overleaf_dropin/` — paper-grade figures/tables ready for Overleaf
 - `bundle.zip` — portable run bundle (used by the Streamlit “Review bundle.zip” feature)
-- `decision_brief.pdf` — optional (requires `reportlab`)
+- [[decision_brief.pdf]] — optional (requires `reportlab`)
 
